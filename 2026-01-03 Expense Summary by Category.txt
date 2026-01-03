@@ -1,0 +1,68 @@
+Expense Summary by Category
+
+🚗 Transportation: $878.07 (Highest)
+
+Enterprise Rent-A-Car: $405.77
+Uber rides (multiple): $394.83
+Parking (Sea Captain): $20.00
+Gas stations: $57.47
+
+Exxon: $20.73
+Shell: $11.50
+7-Eleven gas: $25.24
+
+🍽️ Food & Dining: $811.59
+
+Restaurants/Sit-down:
+
+Harpoon Harry's Crab: $164.00
+Seoul Gool Dae Gee: $83.12
+Coco's Crush: $76.07
+Thai Asiatic: $51.00
+Marumen: $44.00
+On a Roll Sushi & Thai: $42.00
+Bellas Cafe (TPA): $34.40
+Hotel Haya Food & Bev: $31.00
+H Mart: $26.66
+Publix: $26.52
+Tropical Smoothie: $25.85
+Chick-Fil-A (2 visits): $20.75
+Ybor City Chamber: $18.25
+Dunkin: $12.94
+Spaceport Restaurant/Food: $59.04
+DJ's Chicken & Fries: $2.90
+Pete's Coffee: $7.50
+Starbucks: $7.31
+Mashgin Kiosk: $9.39
+7-Eleven (snacks/food): $120.65
+
+🎟️ Entertainment & Attractions: $653.33
+
+Viator tour: $164.78
+Kennedy Space Center (3 visits): $111.24
+ZooTampa: $114.89
+Florida Aquarium: $93.90
+Homosassa Retail & Ferry: $94.36
+Tampa Convention Center (2 visits): $50.15
+Spaceport Ticketing: $15.00
+News & Gifts: $8.00
+23CAP: $10.27
+
+🏨 Accommodation: $159.04
+
+Hilton Tampa Downtown: $159.04
+
+👕 Shopping: $135.38
+
+Adidas Orlando: $63.88
+Duty Free: $71.50
+
+🛒 Miscellaneous: $3.00
+
+Stlr Bay Airside: $3.00
+
+
+Total Expenses: $2,640.41
+
+🏆 Category that costs the most: Transportation ($878.07)
+This is primarily driven by the car rental ($405.77) and frequent Uber rides ($394.83). The second-highest category is Food & Dining at $811.59, followed closely by Entertainment & Attractions at $653.33.
